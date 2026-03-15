@@ -8,7 +8,7 @@ Created by **Krainium**.
 
 ## Aim
 
-To provide a lightweight, all-in-one domain reconnaissance tool for security researchers, penetration testers, and network administrators. Instead of installing multiple separate tools (`knockpy`, `sublist3r`, `nmap`, etc.), DomainRecon combines the most useful recon techniques into a single Python script that runs anywhere Python is installed. The goal is to quickly map a target domain's attack surface by discovering subdomains, inspecting SSL certificates, and identifying related infrastructure — all from one interactive menu.
+To provide a lightweight, all-in-one domain reconnaissance tool for security researchers, penetration testers, and network administrators. Instead of installing multiple separate tools, DomainRecon combines the most useful recon techniques into a single Python script that runs anywhere Python is installed. The goal is to quickly map a target domain's attack surface by discovering subdomains, inspecting SSL certificates, and identifying related infrastructure — all from one interactive menu.
 
 ---
 
